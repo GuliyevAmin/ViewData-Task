@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\quliy\\source\\repos\\ViewTask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|c:\\users\\quliy\\source\\repos\\viewtask\\viewtask\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|solutionrelative:viewtask\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|c:\\users\\quliy\\source\\repos\\viewtask\\viewtask\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|solutionrelative:viewtask\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|c:\\users\\quliy\\source\\repos\\viewtask\\viewtask\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|solutionrelative:viewtask\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|c:\\users\\quliy\\source\\repos\\viewtask\\viewtask\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|solutionrelative:viewtask\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|c:\\users\\quliy\\source\\repos\\viewtask\\viewtask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|solutionrelative:viewtask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|c:\\users\\quliy\\source\\repos\\viewtask\\viewtask\\views\\home\\tasktwo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|solutionrelative:viewtask\\views\\home\\tasktwo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|c:\\users\\quliy\\source\\repos\\viewtask\\viewtask\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|solutionrelative:viewtask\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|c:\\users\\quliy\\source\\repos\\viewtask\\viewtask\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|solutionrelative:viewtask\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|c:\\users\\quliy\\source\\repos\\viewtask\\viewtask\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|solutionrelative:viewtask\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|c:\\users\\quliy\\source\\repos\\viewtask\\viewtask\\viewtask.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0F00C593-BDBA-4A66-80C3-536FEFF79580}|ViewTask\\ViewTask.csproj|solutionrelative:viewtask\\viewtask.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskTwo.cshtml",
+              "DocumentMoniker": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\Views\\Home\\TaskTwo.cshtml",
+              "RelativeDocumentMoniker": "ViewTask\\Views\\Home\\TaskTwo.cshtml",
+              "ToolTip": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\Views\\Home\\TaskTwo.cshtml",
+              "RelativeToolTip": "ViewTask\\Views\\Home\\TaskTwo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T22:49:40.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\Program.cs",
+              "RelativeDocumentMoniker": "ViewTask\\Program.cs",
+              "ToolTip": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\Program.cs",
+              "RelativeToolTip": "ViewTask\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T22:39:46.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeVM.cs",
+              "DocumentMoniker": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\ViewModels\\HomeVM.cs",
+              "RelativeDocumentMoniker": "ViewTask\\ViewModels\\HomeVM.cs",
+              "ToolTip": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\ViewModels\\HomeVM.cs",
+              "RelativeToolTip": "ViewTask\\ViewModels\\HomeVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T22:26:37.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ViewTask\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ViewTask\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T22:25:18.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ViewTask\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\Models\\Product.cs",
+              "RelativeToolTip": "ViewTask\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T22:18:27.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ViewTask\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ViewTask\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T22:15:27.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "ViewTask\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "ViewTask\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T22:11:30.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "ViewTask\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "ViewTask\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T22:11:19.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ViewTask\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ViewTask\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T22:10:42.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ViewTask.csproj",
+              "DocumentMoniker": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\ViewTask.csproj",
+              "RelativeDocumentMoniker": "ViewTask\\ViewTask.csproj",
+              "ToolTip": "C:\\Users\\quliy\\source\\repos\\ViewTask\\ViewTask\\ViewTask.csproj",
+              "RelativeToolTip": "ViewTask\\ViewTask.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-16T22:05:30.248Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

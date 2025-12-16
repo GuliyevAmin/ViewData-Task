@@ -1,0 +1,18 @@
+﻿@using ViewTask.Models
+@using ViewTask.ViewModels
+
+@{
+    ViewData["Title"] = "Products";
+    var products = ViewData["Products"] as List<Product>;
+}
+
+<ul>@ViewData["Title"]</ul>
+<ul>
+    @foreach (var item in products)
+    {
+        <li>@item.Name</li>
+    }
+</ul>
+
+<a href="/Home/TaskTwo">Task 2</a>
+
